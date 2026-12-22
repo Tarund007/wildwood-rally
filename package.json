@@ -1,0 +1,24 @@
+{
+  "name": "wildwood-rally",
+  "version": "1.0.0",
+  "description": "Wildwood Rally - A racing game",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tarund007/wildwood-rally.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Tarund007/wildwood-rally/issues"
+  },
+  "homepage": "https://github.com/Tarund007/wildwood-rally#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
